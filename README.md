@@ -66,10 +66,7 @@ Registro, login, persistência de sessão, carregamento da lista, busca por nome
 
 ## 9. Telas do app
 
-<img src="https://github.com/user-attachments/assets/90f34d8e-fa7d-4ac6-83cf-8cf73ded7bc0" width="220">
-<img src="https://github.com/user-attachments/assets/993a4bbe-4132-4266-ae27-1b4e7ca7b963" width="220">
-<img src="https://github.com/user-attachments/assets/b4018bd4-b491-4b06-960a-b452e89fee80" width="220">
-<img width="739" height="1600" alt="WhatsApp Image 2026-12-10 at 19 22 36" src="https://github.com/user-attachments/assets/92cfc6db-ea83-4905-bc83-acb4632cafc2" />
+<img src="https://github.com/user-attachments/assets/90f34d8e-fa7d-4ac6-83cf-8cf73ded7bc0" width="190"> <img src="https://github.com/user-attachments/assets/993a4bbe-4132-4266-ae27-1b4e7ca7b963" width="190"> <img src="https://github.com/user-attachments/assets/b4018bd4-b491-4b06-960a-b452e89fee80" width="190"> <img src="https://github.com/user-attachments/assets/92cfc6db-ea83-4905-bc83-acb4632cafc2" width="190">
 
 
 
